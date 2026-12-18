@@ -1,5 +1,10 @@
 # זמן עבודה ונוכחות — קובצי התקנה ועדכון
 
+> **יש תוכנה חדשה: WorkTime.** זמן עבודה ונוכחות כבר לא מתפתחת, והמשך הפיתוח עבר ל-WorkTime, תוכנה קלה ומהירה יותר עם אותו רעיון.
+> [להורדת WorkTime](https://github.com/Lev-Good/worktime/releases/latest)
+>
+> הגרסאות הקיימות כאן נשארות זמינות להורדה, והתוכנה המותקנת אצלכם ממשיכה לעבוד כרגיל.
+
 תוכנת Windows בעברית לניהול זמן עבודה, לקוחות, עבודות ותשלומים. **גרסה נוכחית: 1.2.2**.
 
 [הורדת המתקין](https://github.com/Lev-Good/work-clock-releases/releases/download/v1.2.2/work-clock-setup-1.2.2.exe) · [מה חדש בגרסה](https://github.com/Lev-Good/work-clock-releases/releases/tag/v1.2.2)
