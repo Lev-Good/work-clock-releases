@@ -1,7 +1,7 @@
 # זמן עבודה ונוכחות — קובצי התקנה ועדכון
 
 > **יש תוכנה חדשה: WorkTime.** זמן עבודה ונוכחות כבר לא מתפתחת, והמשך הפיתוח עבר ל-WorkTime, תוכנה קלה ומהירה יותר עם אותו רעיון.
-> [להורדת WorkTime](https://github.com/Lev-Good/worktime/releases/latest)
+> [להורדת WorkTime](https://github.com/Lev-Good/worktime-releases/releases/latest)
 >
 > הגרסאות הקיימות כאן נשארות זמינות להורדה, והתוכנה המותקנת אצלכם ממשיכה לעבוד כרגיל.
 
